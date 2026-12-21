@@ -1,6 +1,8 @@
 ## I’m currently working at QuantaJr
 ## Statistics Student
 ## Interested on machine learning
+Skills: 
+Python, Pandas, SQL
 
 
 <!--
