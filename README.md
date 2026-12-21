@@ -1,4 +1,7 @@
-## Hi there 👋
+## I’m currently working at QuantaJr
+## Statistics Student
+## Interested on machine learning
+
 
 <!--
 **mateus2605/mateus2605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
